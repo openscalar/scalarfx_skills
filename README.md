@@ -24,14 +24,16 @@ AI agent ── loads skill ──▶ calls scalarfx MCP tools ──▶ scalarf
 The analysis skill ships a formulas reference:
 [`references/indicators.md`](skills/scalarfx-market-analysis/references/indicators.md).
 
-Together they cover the full 28-tool MCP surface:
+Together they cover the full 30-tool MCP surface:
 `health`, `version`, `account`, `list_symbols`, `symbol_spec`, `quote`,
 `recent_ticks`, `book`, `candles`, `chart`, `list_deals`,
 `list_history_orders`, `list_positions`, `list_orders`,
 `list_broker_accounts`, `check_order`, `calc_profit`, `calc_margin`,
 `open_market`, `place_pending`, `modify_position`, `modify_order`,
 `cancel_order`, `close_position`, `close_all`, `add_broker`, `edit_broker`,
-`delete_broker`.
+`delete_broker`, plus `list_skills` / `get_skill` — the MCP server also
+serves these skill documents live (no install needed; see
+[scalarfx_mcp](https://github.com/openscalar/scalarfx_mcp)).
 
 ## Requirements
 
