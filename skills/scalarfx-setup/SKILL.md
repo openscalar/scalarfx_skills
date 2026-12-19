@@ -15,8 +15,9 @@ and error diagnosis. For the actual work, load the companion skills:
 
 1. A `scalarfxd` core node is running (default `http://127.0.0.1:1337`).
 2. `scalarfx_mcpd` is running and this agent's MCP client is configured for it
-   (default `http://127.0.0.1:13380/mcp`, streamable HTTP). The API key is
-   bound **server-side** — you never see or handle it.
+   (e.g. `https://mcp.scalarfx.xyz/mcp` with an
+   `Authorization: Bearer <scalarfx api key>` header). The client's key
+   identifies the user per call; you never see or handle it.
 3. The scalarfx tools are listed in your tool inventory (`health`, `account`,
    `open_market`, …). If they are missing, the MCP connection is the problem,
    not scalarfx.

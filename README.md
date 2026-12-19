@@ -36,17 +36,27 @@ Together they cover the full 28-tool MCP surface:
 
 1. A running **scalarfx** stack: `scalarfxd` core node + `scalarfx_mcpd`
    (see [scalarfx_mcp](https://github.com/openscalar/scalarfx_mcp)).
-2. An MCP client configured for the server:
+2. An MCP client configured for the server — e.g. an OpenCode-style remote
+   config:
 
    ```json
    {
-     "mcpServers": {
-       "scalarfx": { "url": "http://127.0.0.1:13380/mcp" }
+     "mcp": {
+       "scalarfx": {
+         "type": "remote",
+         "url": "https://mcp.scalarfx.xyz/mcp",
+         "enabled": true,
+         "headers": {
+           "Authorization": "Bearer scalarfx_..."
+         }
+       }
      }
    }
    ```
 
-   The API key stays server-side — skills never handle it.
+   `headers.Authorization` carries the user's scalarfx API key and overrides
+   the server's env-bound key per call (use **https** beyond localhost — the
+   key travels in the header). Skills never handle the key themselves.
 3. An agent runtime that supports the Agent Skills format
    (`SKILL.md` with YAML frontmatter).
 
