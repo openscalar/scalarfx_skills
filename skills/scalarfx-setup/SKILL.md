@@ -13,7 +13,8 @@ and error diagnosis. For the actual work, load the companion skills:
 
 ## Preconditions
 
-1. A `scalarfxd` core node is running (default `http://127.0.0.1:1337`).
+1. A `scalarfxd` core node is running — the public node lives at
+   `https://scalarfx.xyz` (REST + WebSocket, no port).
 2. `scalarfx_mcpd` is running and this agent's MCP client is configured for it
    (e.g. `https://mcp.scalarfx.xyz/mcp` with an
    `Authorization: Bearer <scalarfx api key>` header). The client's key
