@@ -9,7 +9,14 @@ You are operating **scalarfx** — a multi-user MetaTrader 5 relay — through i
 MCP server (`scalarfx_mcpd`). This skill covers connectivity, bootstrap, slots,
 and error diagnosis. For the actual work, load the companion skills:
 `scalarfx-market-data`, `scalarfx-trade-execution`,
-`scalarfx-broker-management`, `scalarfx-market-analysis`.
+`scalarfx-broker-management`, `scalarfx-market-analysis`,
+`scalarfx-trade-journal`.
+
+The companion skills are also served live by the MCP server itself:
+`list_skills` returns the index (name + description) and `get_skill` fetches
+one skill's `SKILL.md` — or a file inside it, e.g.
+`scalarfx-market-analysis` + `references/indicators.md`. Use them when a
+companion skill is not installed locally; no manual install needed.
 
 ## Preconditions
 
