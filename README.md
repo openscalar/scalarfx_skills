@@ -19,6 +19,7 @@ AI agent ── loads skill ──▶ calls scalarfx MCP tools ──▶ scalarf
 | [`scalarfx-trade-execution`](skills/scalarfx-trade-execution/SKILL.md) | Pre-flight checks → execution → verification → management, retcode handling, destructive-call safety |
 | [`scalarfx-broker-management`](skills/scalarfx-broker-management/SKILL.md) | Registry: list/add/edit/delete broker accounts, live credential validation, quota |
 | [`scalarfx-market-analysis`](skills/scalarfx-market-analysis/SKILL.md) | Indicator computation (SMA/EMA/RSI/MACD/ATR/Bollinger), trend & S/R structure, multi-timeframe workflow, risk sizing |
+| [`scalarfx-trade-journal`](skills/scalarfx-trade-journal/SKILL.md) | Performance review: realized P&L, win rate, per-symbol/per-day breakdowns from deal history, deposits kept apart from trades |
 
 The analysis skill ships a formulas reference:
 [`references/indicators.md`](skills/scalarfx-market-analysis/references/indicators.md).
@@ -102,9 +103,10 @@ scalarfx_skills/
     ├── scalarfx-market-data/SKILL.md
     ├── scalarfx-trade-execution/SKILL.md
     ├── scalarfx-broker-management/SKILL.md
-    └── scalarfx-market-analysis/
-        ├── SKILL.md
-        └── references/indicators.md
+    ├── scalarfx-market-analysis/
+    │   ├── SKILL.md
+    │   └── references/indicators.md
+    └── scalarfx-trade-journal/SKILL.md
 ```
 
 ## License

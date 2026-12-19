@@ -31,6 +31,10 @@ fetched in this conversation.
 - Symbol: exact name from `list_symbols` (broker suffixes differ — `BTCUSDm`
   vs `BTCUSD`). Ask the user if ambiguous.
 - Question: trend? momentum? levels? event risk? Position sizing?
+- Broker: with several accounts registered, pin `slot` on every fetch so the
+  analysis reads the feed you actually trade — symbol availability differs per
+  broker (`BTCUSDm` vs `BTCUSD`; synthetics on some only). Omit `slot` =
+  server default (lowest slot in use); state which slot the report uses.
 
 ### 2. Collect data (`scalarfx-market-data` tools)
 
